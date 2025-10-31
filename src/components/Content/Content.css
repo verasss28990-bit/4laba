@@ -1,0 +1,27 @@
+.content {
+  flex: 1;
+  padding: 2rem;
+  background-color: #ecf0f1;
+  transition: all 0.3s ease;
+}
+
+.content--light {
+  background-color: #ecf0f1;
+}
+
+.content--dark {
+  background-color: #1a1a1a;
+}
+
+.content__container {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  min-height: 400px;
+}
+
+.content--dark .content__container {
+  background: #2c2c2c;
+  color: white;
+}
